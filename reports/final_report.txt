@@ -1,0 +1,55 @@
+
+COVID-19 DATA CLEANING & VISUALIZATION REPORT
+=============================================
+
+PROJECT OBJECTIVE
+-----------------
+To clean, preprocess, analyze, and visualize COVID-19 datasets using Python.
+
+DATASETS USED
+-------------
+1. covid_19_india.csv
+2. covid_vaccine_statewise.csv
+3. StatewiseTestingDetails.csv
+
+DATA CLEANING PERFORMED
+-----------------------
+- Handled missing values
+- Removed duplicates
+- Converted date columns
+- Handled outliers using IQR method
+
+KEY FINDINGS
+-------------
+Total Confirmed Cases:
+1813564236
+
+Total Deaths:
+24200465
+
+Total Recovered Cases:
+1642429630
+
+Top 5 States by Confirmed Cases:
+State/UnionTerritory
+Kerala            743563
+Madhya Pradesh    742718
+Haryana           741785
+Tamil Nadu        741488
+Odisha            739995
+Name: Confirmed, dtype: int64
+
+PROJECT OUTCOME
+---------------
+This project demonstrated data cleaning,
+preprocessing, exploratory data analysis,
+and visualization techniques using real-world
+COVID-19 datasets.
+
+TECHNOLOGIES USED
+-----------------
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
